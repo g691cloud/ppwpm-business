@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPWPM Business Listing | Professional Power Washing San Ramon</title>
+    <meta name="description" content="Business listing for Professional Power Washing & Property Maintenance (PPWPM) - San Ramon's premier power washing company serving the Bay Area.">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Local Business Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Professional Power Washing & Property Maintenance",
+        "alternateName": "PPWPM",
+        "description": "San Ramon's #1 rated power washing company providing professional exterior cleaning services throughout the Bay Area",
+        "url": "https://ppwpm.com",
+        "telephone": "(925) 633-4342",
+        "email": "info@ppwpm.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "12907 Alcosta Blvd Unit F",
+            "addressLocality": "San Ramon",
+            "addressRegion": "CA",
+            "postalCode": "94583",
+            "addressCountry": "US"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "80"
+        }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+        
+        .listing-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .business-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #1e3c72;
+        }
+        
+        .logo {
+            width: 120px;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+        
+        .business-name {
+            font-size: 2.2em;
+            color: #1e3c72;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .business-tagline {
+            font-size: 1.2em;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .nap-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-left: 5px solid #1e3c72;
+        }
+        
+        .nap-title {
+            font-size: 1.5em;
+            color: #1e3c72;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .nap-details {
+            font-size: 1.1em;
+            line-height: 1.8;
+        }
+        
+        .nap-item {
+            margin: 12px 0;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .nap-label {
+            font-weight: bold;
+            color: #1e3c72;
+            min-width: 120px;
+            margin-right: 15px;
+        }
+        
+        .nap-value {
+            color: #333;
+        }
+        
+        .description-section {
+            margin: 40px 0;
+        }
+        
+        .description-title {
+            font-size: 1.8em;
+            color: #1e3c72;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .description-text {
+            font-size: 1.1em;
+            line-height: 1.7;
+            color: #555;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+        
+        .website-section {
+            text-align: center;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+        
+        .website-title {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+        
+        .website-link {
+            display: inline-block;
+            background: white;
+            color: #1e3c72;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1em;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .website-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            color: #2a5298;
+        }
+        
+        .rating-section {
+            text-align: center;
+            padding: 20px;
+            background: #fff3cd;
+            border-radius: 8px;
+            border: 1px solid #ffeaa7;
+        }
+        
+        .stars {
+            color: #ffd700;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+        
+        .rating-text {
+            color: #856404;
+            font-weight: bold;
+        }
+        
+        .services-brief {
+            background: #e8f4fd;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border-left: 5px solid #007bff;
+        }
+        
+        .services-title {
+            color: #1e3c72;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .services-list {
+            color: #333;
+            font-size: 1em;
+            line-height: 1.6;
+        }
+        
+        .footer-note {
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+        }
+        
+        @media (max-width: 600px) {
+            .listing-container {
+                margin: 20px 10px;
+                padding: 25px;
+            }
+            
+            .business-name {
+                font-size: 1.8em;
+            }
+            
+            .nap-item {
+                flex-direction: column;
+            }
+            
+            .nap-label {
+                min-width: auto;
+                margin-right: 0;
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="listing-container">
+        <div class="business-header">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibuj8KNF34Z7WTjGYWQS4uc_XX3h47xSNUlkZ16OhhXyIT1uu5SjpUn0mEoueTWdGLHax3064BQ18Q3NVQjA__4E4kc1EAUJQ8oLefg2cTUlrvTikN8eKpA8JggLpHrb5is4FPZqd89Coki91sUi5Js6qxy_7uRDcLQift1R8CfFbA6TbsWXaNU0xBpgk/s137/ppwpm%20logo%20(1).png" alt="PPWPM Logo" class="logo">
+            <h1 class="business-name">Professional Power Washing & Property Maintenance</h1>
+            <p class="business-tagline">San Ramon's #1 Rated Power Washing Company</p>
+        </div>
+
+        <!-- NAP Information -->
+        <div class="nap-section">
+            <h2 class="nap-title">Business Information</h2>
+            <div class="nap-details">
+                <div class="nap-item">
+                    <span class="nap-label">Business Name:</span>
+                    <span class="nap-value">Professional Power Washing & Property Maintenance</span>
+                </div>
+                <div class="nap-item">
+                    <span class="nap-label">Also Known As:</span>
+                    <span class="nap-value">PPWPM</span>
+                </div>
+                <div class="nap-item">
+                    <span class="nap-label">Address:</span>
+                    <span class="nap-value">12907 Alcosta Blvd Unit F, San Ramon, CA 94583</span>
+                </div>
+                <div class="nap-item">
+                    <span class="nap-label">Phone:</span>
+                    <span class="nap-value">(925) 633-4342</span>
+                </div>
+                <div class="nap-item">
+                    <span class="nap-label">Email:</span>
+                    <span class="nap-value">info@ppwpm.com</span>
+                </div>
+                <div class="nap-item">
+                    <span class="nap-label">Service Area:</span>
+                    <span class="nap-value">San Ramon, Dublin, Danville, Alamo, Walnut Creek, Pleasanton, Bay Area</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Business Description -->
+        <div class="description-section">
+            <h2 class="description-title">About Our Business</h2>
+            <p class="description-text">
+                Professional Power Washing & Property Maintenance (PPWPM) is San Ramon's premier exterior cleaning company, proudly serving residential and commercial properties throughout the Bay Area. Established as the region's #1 rated power washing service, we specialize in comprehensive exterior cleaning solutions including roof soft washing, house washing, paver cleaning and sealing, gutter cleaning, window cleaning, and complete facility maintenance.
+            </p>
+            <p class="description-text">
+                Our commitment to excellence is backed by a unique $5,000 satisfaction guarantee and over 500 five-star customer reviews. We use state-of-the-art equipment and eco-friendly cleaning solutions while maintaining full licensing and insurance coverage including liability and workers' compensation. Our trained professionals deliver exceptional results for homeowners associations, senior living facilities, hospitals, universities, parking garages, and property management companies throughout Contra Costa and Alameda counties.
+            </p>
+        </div>
+
+        <!-- Customer Rating -->
+        <div class="rating-section">
+            <div class="stars">★★★★★</div>
+            <div class="rating-text">5.0 Rating • 80+ Google Reviews</div>
+        </div>
+
+        <!-- Services Overview -->
+        <div class="services-brief">
+            <h3 class="services-title">Primary Services</h3>
+            <p class="services-list">
+                Roof Soft Washing • House Soft Wash • Paver Patio Cleaning & Sealing • Gutter Cleaning & Guards • Window Cleaning • H.O.A. Cleaning • Solar Panel Cleaning • Facility Maintenance • Commercial Property Cleaning
+            </p>
+        </div>
+
+        <!-- Website Link -->
+        <div class="website-section">
+            <h3 class="website-title">Visit Our Website</h3>
+            <a href="https://ppwpm.com" class="website-link" rel="dofollow" title="Professional Power Washing San Ramon - PPWPM">
+                PPWPM.com
+            </a>
+        </div>
+
+        <div class="footer-note">
+            Licensed & Insured • Serving San Ramon & Bay Area Since 2010
+        </div>
+    </div>
+</body>
+</html>
